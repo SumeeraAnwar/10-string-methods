@@ -1,0 +1,66 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    border: 2px solid black;
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+}
+h1 {
+    border: 2px solid black;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 20px;
+}
+/* #container {
+    background-color: pink;
+    padding: 20px;
+    border: 2px solid black;
+    margin: auto;
+} */
+input {
+    padding: 10px;
+    width: 300px;
+    /* border-radius: 20px; */
+    border: 2px solid black;
+    margin: auto;
+}
+/* select {
+     padding: 20px;
+    width: 200px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin: auto;
+} */
+button {
+    padding: 20px;
+    width: 200px;
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+/* .description {
+    border: 2px solid black;
+    padding: 20px;
+} */
+/* img {
+    width: 250px;
+    border: 2px solid black;
+    border-radius: 20px;
+} */
+p {
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
